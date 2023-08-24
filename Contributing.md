@@ -1,5 +1,7 @@
 # Contributing
 
+WIP
+
 ## Obtaining your EC firmware version
 
 ### Linux
