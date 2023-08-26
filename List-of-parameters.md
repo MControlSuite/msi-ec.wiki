@@ -46,4 +46,4 @@ Possible EC addresses | 0x98
 
 This entry enables the cooler boost function. It improves the laptop cooling by boosting the fan speed.
 
-The EC address seems to be universal, at least across the models supported by this driver.
+The EC address seems to be universal ([0x98], bit 7), at least across the models supported by this driver.
