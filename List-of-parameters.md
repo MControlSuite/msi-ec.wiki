@@ -34,3 +34,16 @@ Valid values | left, right
 Possible EC addresses | 0xbf, 0xe8
 
 This entry allows swapping the function key and the windows key
+
+### Cooler Boost
+
+| | |
+|-|-|
+Location | `/sys/devices/platform/msi-ec/cooler_boost`
+Access | Read, Write
+Valid values | on, off
+Possible EC addresses | 0x98
+
+This entry enables the cooler boost function. It improves the laptop cooling by boosting the fan speed.
+
+The EC address seems to be universal, at least across the models supported by this driver.
