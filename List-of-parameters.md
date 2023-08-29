@@ -1,8 +1,6 @@
 # List of parameters
 
-## Platform device entries
-
-### Webcam
+## Webcam
 
 | | |
 |-|-|
@@ -13,7 +11,7 @@ Possible EC addresses | 0x2e
 
 This entry enables/disables the integrated webcam (same way the keyboard button does it)
 
-### Webcam Block
+## Webcam Block
 
 | | |
 |-|-|
@@ -24,7 +22,7 @@ Possible EC addresses | 0x2f
 
 This parameter disables the integrated webcam and blocks it from being enabled by a keyboard button. `on` means the webcam is blocked
 
-### Fn-Win swap
+## Fn-Win swap
 
 | | |
 |-|-|
@@ -35,7 +33,7 @@ Possible EC addresses | 0xbf, 0xe8
 
 This entry allows swapping the function key and the windows key
 
-### Cooler Boost
+## Cooler Boost
 
 | | |
 |-|-|
@@ -48,7 +46,7 @@ This entry enables the cooler boost function. It improves the laptop cooling by 
 
 The EC address seems to be universal ([0x98], bit 7), at least across the models supported by this driver.
 
-### Shift Mode
+## Shift Mode
 
 | | |
 |-|-|
@@ -63,9 +61,25 @@ Originally this was the only parameter known to be related to the "Shift Mode" p
 
 Reference EC values:
 
-| mode    | value |
-|---------|-------|
-| eco     | 0xc2  |
-| comfort | 0xc1  |
-| sport   | 0xc0  |
-| turbo   | 0xc4  |
+| mode        | value |
+|-------------|-------|
+| unspecified | 0x80  |
+| eco         | 0xc2  |
+| comfort     | 0xc1  |
+| sport       | 0xc0  |
+| turbo       | 0xc4  |
+
+## Super Battery
+
+| | |
+|-|-|
+Location | `/sys/devices/platform/msi-ec/super_battery`
+Access | Read, Write
+Valid values | -
+Possible EC addresses | 0xd5, 0xeb, 0xe5
+
+**Warning: this parameter is WIP**
+
+This entry represents the performance modes (different from the Shift Mode).
+
+The parameter changes with the Shift Mode of the MSI Dragon Center. Originally we associated it only with the "super battery" shift mode, thus the name.
