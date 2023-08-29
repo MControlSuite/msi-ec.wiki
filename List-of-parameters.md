@@ -47,3 +47,25 @@ Possible EC addresses | 0x98
 This entry enables the cooler boost function. It improves the laptop cooling by boosting the fan speed.
 
 The EC address seems to be universal ([0x98], bit 7), at least across the models supported by this driver.
+
+### Shift Mode
+
+| | |
+|-|-|
+Location | (1) `/sys/devices/platform/msi-ec/shift_mode` <br> (2) `/sys/devices/platform/msi-ec/available_shift_modes`
+Access | (1) Read, Write <br> (2) Read
+Valid values | unspecified (read-only), eco, comfort, sport, turbo
+Possible EC addresses | 0xf2, 0xd2
+
+This parameter represents the performance modes. `available_shift_modes` reports the available modes.
+
+Originally this was the only parameter known to be related to the "Shift Mode" parameter of the MSI Dragon Center, thus the name. Now we know another one (see Super Battery) but don't have enough info to properly rename it.
+
+Reference EC values:
+
+| mode    | value |
+|---------|-------|
+| eco     | 0xc2  |
+| comfort | 0xc1  |
+| sport   | 0xc0  |
+| turbo   | 0xc4  |
