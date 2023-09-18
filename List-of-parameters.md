@@ -132,3 +132,14 @@ Reference EC values:
 | silent      | 0x1d, 0x1f |
 | basic       | 0x4d, 0x4f |
 | advanced    | 0x8d, 0x8f |
+
+## Battery thresholds
+
+| | |
+|-|-|
+Location | (1) `/sys/class/power_supply/<supply_name>/charge_control_start_threshold` <br> (2) `/sys/class/power_supply/<supply_name>/charge_control_end_threshold`
+Access | Read, Write
+Valid values | 0 - 100 (percent)
+Possible EC addresses | 0xef, 0xd7
+
+These parameters control charging thresholds. Battery stops charging when it reaches the end threshold and starts charging when it reaches the start threshold. Thresholds are always 10% apart
