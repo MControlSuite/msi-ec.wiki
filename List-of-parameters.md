@@ -1,5 +1,16 @@
 # List of parameters
 
+## EC firmware version
+
+| | |
+|-|-|
+Location | `/sys/devices/platform/msi-ec/fw_version`
+Access | Read
+Valid values | a 12 character long version string
+EC address | 0xa0..0xac
+
+This entry reports the version of the EC firmware. Not to be confused with the BIOS firmware version.
+
 ## Webcam
 
 | | |
@@ -93,7 +104,7 @@ Access | (1) Read, Write <br> (2) Read
 Valid values | auto, silent, basic, advanced
 Possible EC addresses | 0xf4, 0xd4
 
-These parameters control the fan mode. `available_fan_modes` reports the available modes.
+The `fan_mode` parameter controls the fan mode. It provides a set of profiles for adjusting the fan speed under specific criteria. `available_fan_modes` reports the available modes.
 
 Supported modes are:
 
