@@ -6,10 +6,21 @@
 |-|-|
 Location | `/sys/devices/platform/msi-ec/fw_version`
 Access | Read
-Valid values | a 12 character long version string
-EC address | 0xa0..0xac
+Valid values | a 12 character long string
+EC address | [0xa0..0xac) (12 bytes)
 
 This entry reports the version of the EC firmware. Not to be confused with the BIOS firmware version.
+
+## EC firmware release date
+
+| | |
+|-|-|
+Location | `/sys/devices/platform/msi-ec/fw_version`
+Access | Read
+Valid values | a 19 character long string
+EC address | [0xac..0xbc) (16 bytes)
+
+This entry reports the release date and time of the EC firmware.
 
 ## Webcam
 
