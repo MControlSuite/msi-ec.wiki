@@ -2,6 +2,25 @@
 
 WIP
 
+## Prerequisites
+
+### Linux
+
+Get the latest version of the driver, build it and load it in the debug mode:
+
+```
+make
+sudo make load-debug
+```
+
+You can also *re*load the driver if you have already loaded it previously:
+
+```
+sudo make reload-debug
+```
+
+Make sure the driver is working
+
 ## Obtaining your EC firmware version
 
 ### Linux
