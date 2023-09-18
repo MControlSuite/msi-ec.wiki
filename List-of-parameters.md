@@ -83,3 +83,30 @@ Possible EC addresses | 0xd5, 0xeb, 0xe5
 This entry represents the performance modes (different from the Shift Mode).
 
 The parameter changes with the Shift Mode of the MSI Dragon Center. Originally we associated it only with the "super battery" shift mode, thus the name.
+
+## Fan Mode
+
+| | |
+|-|-|
+Location | (1) `/sys/devices/platform/msi-ec/fan_mode` <br> (2) `/sys/devices/platform/msi-ec/available_fan_modes`
+Access | (1) Read, Write <br> (2) Read
+Valid values | auto, silent, basic, advanced
+Possible EC addresses | 0xf4, 0xd4
+
+These parameters control the fan mode. `available_fan_modes` reports the available modes.
+
+Supported modes are:
+
+- `auto`: the fan speed is controlled automatically
+- `silent`: very low fan speed to keep the fan quiet
+- `basic`: custom constant fan speed
+- `advanced`: custom fan curve
+
+Reference EC values:
+
+| mode        | values     |
+|-------------|------------|
+| auto        | 0x0d, 0x0f |
+| silent      | 0x1d, 0x1f |
+| basic       | 0x4d, 0x4f |
+| advanced    | 0x8d, 0x8f |
